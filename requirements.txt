@@ -1,0 +1,2 @@
+# ENA4 koffiebar | versie: automatisch-v4.4-public.1
+jura-connect==0.16.2 --hash=sha256:06a166230095b211dde33f67ee5877a2974feaa4c2870a209939c44f69bcc3e5

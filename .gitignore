@@ -1,0 +1,20 @@
+# ENA4 koffiebar | versie: automatisch-v4.4-public.1
+.env
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.log
+__pycache__/
+.pytest_cache/
+.DS_Store
+web-password
+credentials.json
+.venv/
+.env.*
+!.env.example
+/data/
+*.pem
+*.key
+*.p12
+*.pfx
